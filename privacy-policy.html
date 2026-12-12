@@ -20,7 +20,7 @@
   <h2>Data you save in the app</h2>
   <p>The app stores what you enter or attach:</p>
   <ul>
-    <li>item details: name, brand, model, serial number, price, purchase date, warranty details and notes</li>
+    <li>item details: name, brand, model, serial number, price, purchase date, receipt code (JIR or ZKI), warranty details and notes</li>
     <li>store details: name, email, phone, address and website</li>
     <li>photos, receipts, PDFs and other documents you attach</li>
     <li>app settings and a record of reminders already shown</li>
@@ -29,7 +29,7 @@
 
   <h2>Permissions</h2>
   <ul>
-    <li><strong>Camera:</strong> to photograph receipts and scan serial numbers, only when you choose to.</li>
+    <li><strong>Camera:</strong> to photograph receipts and scan serial numbers and receipt QR codes, only when you choose to.</li>
     <li><strong>Notifications:</strong> to show warranty and backup reminders.</li>
   </ul>
 
@@ -48,8 +48,12 @@
   <h2>Android system backup</h2>
   <p>If backup is turned on in your phone's settings, Android may also save the app's data to your Google account, so it can be restored on a new phone. This is a feature of Android, and you can turn it off in your phone's settings.</p>
 
-  <h2>Serial number scanning</h2>
-  <p>Scanning uses Google ML Kit. Your photos and the recognized text are processed on your phone and are not sent to Google. ML Kit may send Google technical data, such as device and app information, performance metrics and identifiers for the installation, for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</p>
+  <h2>Serial number and receipt scanning</h2>
+  <p>When you add a receipt, the app looks for the QR code on Croatian fiscal receipts and reads the purchase date, total and receipt code (JIR or ZKI) from it. This happens on your phone. The app does not open the link in the code or contact the tax authority.</p>
+  <p>Scanning uses Google ML Kit. Your photos, the recognized text and the contents of the codes are processed on your phone and are not sent to Google. ML Kit may send Google technical data, such as device and app information, performance metrics and identifiers for the installation, for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>.</p>
+
+  <h2>Rating the app</h2>
+  <p>The app may occasionally ask Google Play to show its rating window. Google provides that window and handles any rating or review you submit under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. The app is not told whether you left a rating. Reviews you publish on Google Play are public.</p>
 
   <h2>Sharing</h2>
   <p>The developer does not sell or share your data. Data leaves the app at your request when you export it, share it or prepare a claim email. It then goes to the app or location you choose, and that service's own privacy policy applies.</p>
